@@ -25,11 +25,11 @@ Sketch Dimension to set the spacing between them to 0.148, defining the base thi
 and 1.986.
 10. From that centre, draw two concentric circles using Center Diameter Circle. Set their radii to 2.113 and 2.261, leaving a 0.148 gap between them.
 11. Add a reference line, then trim the circles so only the bowl’s curved wall remains.
+<img width="808" height="768" alt="Screenshot 2026-12-03 211717" src="https://github.com/user-attachments/assets/1c92fa28-6f23-43dc-bf34-af06fbdd1a94" />
 
 12. Use Sketch Dimension to set the sketch’s overall height to 3.520. Confirm the profile is closed, then click Finish Sketch.
 13. Select Create > Revolve, then choose the profile and set the
 vertical construction line as the axis. Enter 360° and click OK.
-<img width="808" height="768" alt="Screenshot 2026-12-03 211717" src="https://github.com/user-attachments/assets/1c92fa28-6f23-43dc-bf34-af06fbdd1a94" />
 
 
 
